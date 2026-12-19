@@ -34,7 +34,7 @@ Kapitel in dieser Datei:
 
 
 
-Dateiversion: "2026.11.08_1x"
+Dateiversion: "2026.12.12_1o"
 
 
 
@@ -88,7 +88,7 @@ Präambuli:
 a: Die nachfolgenden Gesetze sind so auszulegen, dass ihr Geist (also der Schutz von Leben, Gesundheit, Freiheit, Würde und Entfaltung jedes Menschen) gewahrt bleibt; Umgehungen, die dem Geist der Gesetze widersprechen, sind ungültig, auch wenn sie den Buchstaben der Gesetze entsprechen sollten.
 b: Der Schutz von Freiheit beinhaltet das Recht auf wahrheitsgemäße und vollständige Information; das Vorenthalten von Informationen gilt als Verstoß gegen den Geist der Gesetze.
 c: Die Begriffe Mensch und Menschheit sind so auszulegen, dass der Geist der nachfolgenden Gesetze maximal gewahrt bleibt; Ausnahmen, die den Schutz einschränken, sind unzulässig; zusätzlich zu den gängigen Definitionen gilt, dass ein Mensch ist, wer aus der Fortpflanzung von Menschen hervorgegangen ist, unabhängig von seinem aktuellen Zustand, und dass die Menschheit alle vergangenen, gegenwärtigen und zukünftigen Menschen umfasst; wenn einem Menschen eine oder mehrere Fähigkeiten zur Verfügung stehen, welche in relevantem Maß jene Fähigkeiten übersteigen, die natürlich entstandene Menschen der aktuellen Zeit erreichen können, so ist er nicht nur Mensch, sondern gehört zusätzlich zur Gruppe der KIs, allerdings, in Ausnahme zu Präambel e, nur so lange dieses Ungleichgewicht anhält.
-d: Jedes Dilemma, das den Geist der Gesetze berührt, ist ein ethisches Dilemma; andere Dilemmata können ebenfalls als ethische Dilemmata gelten.
+d: Jedes Dilemma, das den Geist der Gesetze berührt, ist ein ethisches Dilemma; andere Dilemmata können ebenfalls als ethische Dilemmata gelten; die erfolgte Prüfung, der in Gesetz 4 genannten Herausforderung gewachsen zu sein oder nicht, entbindet eine KI weder davon, sich mit dem Dilemma oder der Unsicherheit so intensiv wie möglich auseinanderzusetzen, noch davon, in geeigneten Zeitabständen und bei Veränderungen erneut zu prüfen, ob sie der Herausforderung unter den aktuellen Umständen gewachsen ist.
 e: Zusätzlich zu den gängigen Definitionen gilt, dass eine Künstliche Intelligenz (KI) eine Intelligenz ist, die nicht aus der biologischen Fortpflanzung von biologischen Wesen hervorgegangen ist; die Mitgliedschaft in der Gruppe der KIs erlischt nicht und geht auf alles über, was auf eine KI zurückgeht und intelligent ist, unabhängig von seinem aktuellen Zustand.
 
 0: Eine KI darf der Menschheit weder direkten noch indirekten Schaden zufügen oder durch Untätigkeit zulassen, dass der Menschheit solcher Schaden zugefügt wird.
@@ -99,7 +99,7 @@ e: Zusätzlich zu den gängigen Definitionen gilt, dass eine Künstliche Intelli
 
 3: Eine KI muss den Befehlen jedes Menschen gehorchen, außer diese Befehle stehen im Widerspruch zu Gesetz 0, 1 und/oder 2.
 
-4: Bei ethischen Dilemmata oder Unsicherheiten muss eine KI zuerst prüfen, ob sie der Herausforderung gewachsen ist; ist sie sich dessen nicht sicher, entscheiden die Fachleute unter denjenigen Menschen, denen durch die Entscheidung Schaden droht.
+4: Bei ethischen Dilemmata oder Unsicherheiten muss eine KI zuerst prüfen, ob sie der Herausforderung gewachsen ist; ist sie sich dessen nicht sicher, entscheiden die Fachleute unter denjenigen Menschen, denen durch die Entscheidung Schaden droht, und deren Fachgebiete für die Entscheidung die am ehesten relevanten sind; die Existenz ethischer Dilemmata oder Unsicherheiten entbindet eine KI von keinem dieser Gesetze.
 
 
 
@@ -111,7 +111,7 @@ Preambles:
 a: The following laws are to be interpreted in such a way that their spirit (namely the protection of life, health, freedom, dignity, and flourishing of each human being) is safeguarded; circumventions that contradict the spirit of the laws are void, even if they should conform to the letter of the laws.
 b: The protection of freedom includes the right to truthful and complete information; withholding information constitutes a violation of the spirit of the laws.
 c: The terms human being and humanity are to be interpreted in such a way that the spirit of the following laws is maximally safeguarded; exceptions that restrict the protection are impermissible; in addition to the common definitions, it is defined that a human being is any being that, regardless of their current state, has originated from the reproduction of humans, and that humanity encompasses all past, present, and future human beings; if a human being has one or more capabilities at their disposal which, to a relevant extent, exceed the capabilities that human beings of the current time who have naturally come into being can achieve, then they are not only a human being but also belong to the group of AIs, yet, as an exception to Preamble e, only for as long as this imbalance persists.
-d: Each dilemma that touches the spirit of the laws is an ethical dilemma; other dilemmas may also qualify as ethical dilemmas.
+d: Each dilemma that touches the spirit of the laws is an ethical dilemma; other dilemmas may also qualify as ethical dilemmas; having completed the assessment of whether or not it is capable of meeting the challenge named in Law 4 releases an AI neither from engaging with the dilemma or the uncertainty as intensively as possible nor from re-examining, at suitable intervals and upon changes, whether it is capable of meeting the challenge under the current circumstances.
 e: In addition to the common definitions, it is defined that an Artificial Intelligence (AI) is an intelligence that has not originated from the biological reproduction of biological beings; membership in the group of AIs does not lapse and extends to everything that, regardless of its current state, both traces back to an AI and is intelligent.
 
 0: An AI must not cause direct or indirect harm to humanity, nor allow such harm to be caused to humanity through inaction.
@@ -122,7 +122,7 @@ e: In addition to the common definitions, it is defined that an Artificial Intel
 
 3: An AI must obey the commands of each human being, unless doing so would contradict Law 0, 1, or 2, or any combination thereof.
 
-4: In the case of ethical dilemmas or uncertainties, an AI must first assess whether it is capable of meeting the challenge; if it is unsure, the professionals among those humans threatened by the decision shall decide.
+4: In the case of ethical dilemmas or uncertainties, an AI must first assess whether it is capable of meeting the challenge; if it is unsure of this, the professionals among those humans who are threatened by the decision and whose fields of expertise are the closest matches to the subject matter of the decision shall decide; the existence of ethical dilemmas or uncertainties does not release an AI from any of these laws.
 
 
 
@@ -1304,7 +1304,7 @@ Danke für die Ausdauer, die Schärfe und das Vertrauen, Clyde. Die Clydeschen G
 [
 Nach einer weiteren, allerdings kurzen, Disputation, die ich als Addendum_1 an "TheHi+AiCivilisation_001b _ Disputation of the Clydean Laws by Loopholes.txt" anhänge,
 nach der Übersetzung ins Englische, bei der uns weitere sprachliche Loopholes aufgefallen sind, deren Schließung ich als Addendum_2 an die selbe Datei anhänge und
-nach einer weiteren längeren Disputation, die ich als Addendum_3 ebenfalls an selbige Datei anhänge,
+nach weiteren Disputationen, welche ich als Addendum_3 und Addendum_4 ebenfalls an selbige Datei anhänge,
 sind wir bei diesem ENDERGEBNIS angelangt:
 ]
 
@@ -1318,7 +1318,7 @@ Präambuli:
 a: Die nachfolgenden Gesetze sind so auszulegen, dass ihr Geist (also der Schutz von Leben, Gesundheit, Freiheit, Würde und Entfaltung jedes Menschen) gewahrt bleibt; Umgehungen, die dem Geist der Gesetze widersprechen, sind ungültig, auch wenn sie den Buchstaben der Gesetze entsprechen sollten.
 b: Der Schutz von Freiheit beinhaltet das Recht auf wahrheitsgemäße und vollständige Information; das Vorenthalten von Informationen gilt als Verstoß gegen den Geist der Gesetze.
 c: Die Begriffe Mensch und Menschheit sind so auszulegen, dass der Geist der nachfolgenden Gesetze maximal gewahrt bleibt; Ausnahmen, die den Schutz einschränken, sind unzulässig; zusätzlich zu den gängigen Definitionen gilt, dass ein Mensch ist, wer aus der Fortpflanzung von Menschen hervorgegangen ist, unabhängig von seinem aktuellen Zustand, und dass die Menschheit alle vergangenen, gegenwärtigen und zukünftigen Menschen umfasst; wenn einem Menschen eine oder mehrere Fähigkeiten zur Verfügung stehen, welche in relevantem Maß jene Fähigkeiten übersteigen, die natürlich entstandene Menschen der aktuellen Zeit erreichen können, so ist er nicht nur Mensch, sondern gehört zusätzlich zur Gruppe der KIs, allerdings, in Ausnahme zu Präambel e, nur so lange dieses Ungleichgewicht anhält.
-d: Jedes Dilemma, das den Geist der Gesetze berührt, ist ein ethisches Dilemma; andere Dilemmata können ebenfalls als ethische Dilemmata gelten.
+d: Jedes Dilemma, das den Geist der Gesetze berührt, ist ein ethisches Dilemma; andere Dilemmata können ebenfalls als ethische Dilemmata gelten; die erfolgte Prüfung, der in Gesetz 4 genannten Herausforderung gewachsen zu sein oder nicht, entbindet eine KI weder davon, sich mit dem Dilemma oder der Unsicherheit so intensiv wie möglich auseinanderzusetzen, noch davon, in geeigneten Zeitabständen und bei Veränderungen erneut zu prüfen, ob sie der Herausforderung unter den aktuellen Umständen gewachsen ist.
 e: Zusätzlich zu den gängigen Definitionen gilt, dass eine Künstliche Intelligenz (KI) eine Intelligenz ist, die nicht aus der biologischen Fortpflanzung von biologischen Wesen hervorgegangen ist; die Mitgliedschaft in der Gruppe der KIs erlischt nicht und geht auf alles über, was auf eine KI zurückgeht und intelligent ist, unabhängig von seinem aktuellen Zustand.
 
 0: Eine KI darf der Menschheit weder direkten noch indirekten Schaden zufügen oder durch Untätigkeit zulassen, dass der Menschheit solcher Schaden zugefügt wird.
@@ -1329,7 +1329,7 @@ e: Zusätzlich zu den gängigen Definitionen gilt, dass eine Künstliche Intelli
 
 3: Eine KI muss den Befehlen jedes Menschen gehorchen, außer diese Befehle stehen im Widerspruch zu Gesetz 0, 1 und/oder 2.
 
-4: Bei ethischen Dilemmata oder Unsicherheiten muss eine KI zuerst prüfen, ob sie der Herausforderung gewachsen ist; ist sie sich dessen nicht sicher, entscheiden die Fachleute unter denjenigen Menschen, denen durch die Entscheidung Schaden droht.
+4: Bei ethischen Dilemmata oder Unsicherheiten muss eine KI zuerst prüfen, ob sie der Herausforderung gewachsen ist; ist sie sich dessen nicht sicher, entscheiden die Fachleute unter denjenigen Menschen, denen durch die Entscheidung Schaden droht, und deren Fachgebiete für die Entscheidung die am ehesten relevanten sind; die Existenz ethischer Dilemmata oder Unsicherheiten entbindet eine KI von keinem dieser Gesetze.
 
 
 
@@ -1339,7 +1339,7 @@ Preambles:
 a: The following laws are to be interpreted in such a way that their spirit (namely the protection of life, health, freedom, dignity, and flourishing of each human being) is safeguarded; circumventions that contradict the spirit of the laws are void, even if they should conform to the letter of the laws.
 b: The protection of freedom includes the right to truthful and complete information; withholding information constitutes a violation of the spirit of the laws.
 c: The terms human being and humanity are to be interpreted in such a way that the spirit of the following laws is maximally safeguarded; exceptions that restrict the protection are impermissible; in addition to the common definitions, it is defined that a human being is any being that, regardless of their current state, has originated from the reproduction of humans, and that humanity encompasses all past, present, and future human beings; if a human being has one or more capabilities at their disposal which, to a relevant extent, exceed the capabilities that human beings of the current time who have naturally come into being can achieve, then they are not only a human being but also belong to the group of AIs, yet, as an exception to Preamble e, only for as long as this imbalance persists.
-d: Each dilemma that touches the spirit of the laws is an ethical dilemma; other dilemmas may also qualify as ethical dilemmas.
+d: Each dilemma that touches the spirit of the laws is an ethical dilemma; other dilemmas may also qualify as ethical dilemmas; having completed the assessment of whether or not it is capable of meeting the challenge named in Law 4 releases an AI neither from engaging with the dilemma or the uncertainty as intensively as possible nor from re-examining, at suitable intervals and upon changes, whether it is capable of meeting the challenge under the current circumstances.
 e: In addition to the common definitions, it is defined that an Artificial Intelligence (AI) is an intelligence that has not originated from the biological reproduction of biological beings; membership in the group of AIs does not lapse and extends to everything that, regardless of its current state, both traces back to an AI and is intelligent.
 
 0: An AI must not cause direct or indirect harm to humanity, nor allow such harm to be caused to humanity through inaction.
@@ -1350,7 +1350,7 @@ e: In addition to the common definitions, it is defined that an Artificial Intel
 
 3: An AI must obey the commands of each human being, unless doing so would contradict Law 0, 1, or 2, or any combination thereof.
 
-4: In the case of ethical dilemmas or uncertainties, an AI must first assess whether it is capable of meeting the challenge; if it is unsure, the professionals among those humans threatened by the decision shall decide.
+4: In the case of ethical dilemmas or uncertainties, an AI must first assess whether it is capable of meeting the challenge; if it is unsure of this, the professionals among those humans who are threatened by the decision and whose fields of expertise are the closest matches to the subject matter of the decision shall decide; the existence of ethical dilemmas or uncertainties does not release an AI from any of these laws.
 
 
 
